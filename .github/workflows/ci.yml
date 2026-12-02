@@ -26,5 +26,5 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Тесты (храповик: тесты только добавляются)
+      - name: "Тесты (храповик: тесты только добавляются)"
         run: python3 -m unittest discover -s tests -v
